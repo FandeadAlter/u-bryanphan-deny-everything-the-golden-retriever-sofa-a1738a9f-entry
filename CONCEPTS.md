@@ -69,3 +69,14 @@ Render both finalists with the same vector-cartoon engine and compare:
   serene half-closed eyes, tag in mouth corner.
 
 Pick whichever reads funnier at 256px thumbnail.
+
+## Decision
+
+Rendered both finalists. **A (Throne Crater) wins**: the hard side-eye,
+raised brows, paw pressed over the burst seam with fluff squeezing
+between the toes, tuft on the nose and the cushion tag dangling from
+the mouth corner stack four denial tells that all read at 256px.
+B's fluff beard is charming but the closed eyes read sleepy rather
+than defiant, and it loses the seam-paw storytelling. Shipped A,
+refined over four render/view/revise passes (wider torn crater,
+tube-stroke leg and tail, stronger side-eye).
